@@ -1,15 +1,142 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CBSE Class 12 Result Sheet</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f7f6;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+      margin: 0;
+    }
+
+    .table-container {
+      width: 100%;
+      max-width: 750px;
+      background-color: #ffffff;
+      padding: 24px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    h2 {
+      text-align: center;
+      color: #1e3a8a;
+      margin-top: 0;
+      margin-bottom: 20px;
+      letter-spacing: 0.5px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse; /* Merges adjacent borders cleanly */
+      border: 2px solid #1e3a8a;
+      text-align: center;
+    }
+
+    thead {
+      background-color: #1e3a8a;
+      color: #ffffff;
+    }
+
+    th, td {
+      padding: 12px 15px;
+      border: 1px solid #cbd5e1;
+    }
+
+    th {
+      font-weight: 600;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+    }
+
+    /* Left-align the Subject column for better readability */
+    th:first-child, td:first-child {
+      text-align: left;
+      width: 30%;
+    }
+
+    /* Alternating row colors (Zebra striping) */
+    tbody tr:nth-child(even) {
+      background-color: #f8fafc;
+    }
+
+    /* Subtle hover highlight */
+    tbody tr:hover {
+      background-color: #e0e7ff;
+      transition: background-color 0.2s ease;
+    }
+
+    .grade-a1 {
+      color: #15803d;
+      font-weight: bold;
+    }
+
+    .grade-a2 {
+      color: #0369a1;
+      font-weight: bold;
+    }
+  </style>
 </head>
 <body>
-    <!-- add table here -->
 
-        
+  <div class="table-container">
+    <h2>CBSE Class XII - Statement of Marks</h2>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>Subject</th>
+          <th>Theory (80)</th>
+          <th>Practical (20)</th>
+          <th>Total (100)</th>
+          <th>Grade</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>English Core</td>
+          <td>74</td>
+          <td>19</td>
+          <td><strong>93</strong></td>
+          <td class="grade-a1">A1</td>
+        </tr>
+        <tr>
+          <td>Mathematics</td>
+          <td>76</td>
+          <td>20</td>
+          <td><strong>96</strong></td>
+          <td class="grade-a1">A1</td>
+        </tr>
+        <tr>
+          <td>Physics</td>
+          <td>68</td>
+          <td>20</td>
+          <td><strong>88</strong></td>
+          <td class="grade-a2">A2</td>
+        </tr>
+        <tr>
+          <td>Chemistry</td>
+          <td>71</td>
+          <td>19</td>
+          <td><strong>90</strong></td>
+          <td class="grade-a1">A1</td>
+        </tr>
+        <tr>
+          <td>Computer Science</td>
+          <td>67*</td>
+          <td>30*</td>
+          <td><strong>97</strong></td>
+          <td class="grade-a1">A1</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
 </body>
 </html>
